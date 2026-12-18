@@ -1,0 +1,184 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #101827;
+    color: white;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #172235;
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.sidebar h2 span {
+    color: #38bdf8;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 15px;
+    margin: 8px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+    background: #26364f;
+    color: #38bdf8;
+}
+
+.main {
+    flex: 1;
+    padding: 35px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+.welcome {
+    padding: 40px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    margin-bottom: 20px;
+}
+
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    color: #071525;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card, .panel {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p, .panel p {
+    color: #cbd5e1;
+}
+
+.panel {
+    max-width: 800px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-top: 18px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #0f172a;
+    color: white;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#result-panel {
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+#chat-messages {
+    height: 300px;
+    overflow-y: auto;
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.message {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    background: #26364f;
+}
+
+.message.user {
+    background: #164e63;
+}
+
+@media (max-width: 700px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .main {
+        padding: 20px;
+    }
+}
